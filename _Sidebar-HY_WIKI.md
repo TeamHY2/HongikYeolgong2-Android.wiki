@@ -1,8 +1,8 @@
 # 📚 Wiki Navigation
 
-## 컨벤션
+## ✅ 컨벤션
 
-## 논의사항
+## 💬 논의사항
 <details>
 <summary>아키텍처</summary>
 <div markdown="1">
@@ -13,5 +13,5 @@
 </details>
 
 
-## 시행착오
+## 💥 시행착오
 
